@@ -1,0 +1,2 @@
+{"messages": [{"role": "user", "content": "What is the leave policy for contractors?"}, {"role": "assistant", "content": "Contractors are eligible for unpaid leave with manager approval. Paid leave benefits apply only to full-time employees."}]}
+{"messages": [{"role": "user", "content": "Summarize the invoice email from ACME in March."}, {"role": "assistant", "content": "The ACME March invoice email requests payment of $4,250 by March 28 and includes updated bank account details."}]}

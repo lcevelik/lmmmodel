@@ -1,0 +1,40 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.env
+venv/
+*.egg-info/
+dist/
+build/
+
+# Trained models and large files
+models/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Processed data (generated artifacts)
+data/processed/
+*.faiss
+
+# Experiment tracking
+wandb/
+mlruns/
+runs/
+mlartifacts/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
